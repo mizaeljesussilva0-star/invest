@@ -1,0 +1,6 @@
+{
+  "name": "SecureRemoteConnect - Remote Session & Support Platform",
+  "description": "Secure remote support and video session platform with explicit client consent, real-time video/audio streaming, and admin dashboard.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
